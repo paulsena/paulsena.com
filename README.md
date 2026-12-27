@@ -10,7 +10,7 @@ The background is Conway's Game of Life coupled to a toy bubble chamber. Collisi
 | `css/site.css` | Styles for both themes, and the print layout used for the PDF |
 | `js/field.js` | The Life and particle simulation |
 | `js/shell.js` | Status bar, shell and photo albums |
-| `tools/photos.mjs` | Copies public Google Photos albums into `photos/` |
+| `tools/photos.mjs` | Builds the photo timeline from shared Google Photos albums |
 | `tools/render.mjs` | Regenerates the PDF résumé and `img/og.png` from the page |
 | `lmkytfy/` | An old joke, left alone |
 

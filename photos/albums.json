@@ -1,1 +1,373 @@
-[]
+[
+ {
+  "title": "Vermont",
+  "when": "Aug 2020 – Jan 2021",
+  "photos": [
+   {
+    "small": "photos/vermont/01-s.webp",
+    "large": "photos/vermont/01.webp",
+    "w": 866,
+    "h": 605,
+    "alt": "A tree lit gold beside two silos and a barn under dark clouds"
+   },
+   {
+    "small": "photos/vermont/02-s.webp",
+    "large": "photos/vermont/02.webp",
+    "w": 1200,
+    "h": 1600,
+    "alt": "A spotted horse in a red halter"
+   },
+   {
+    "small": "photos/vermont/03-s.webp",
+    "large": "photos/vermont/03.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Clouds mirrored in a still lake"
+   },
+   {
+    "small": "photos/vermont/04-s.webp",
+    "large": "photos/vermont/04.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A bass guitar lying in the grass by the water"
+   },
+   {
+    "small": "photos/vermont/05-s.webp",
+    "large": "photos/vermont/05.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A steel truss bridge at dusk"
+   },
+   {
+    "small": "photos/vermont/06-s.webp",
+    "large": "photos/vermont/06.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Sunflowers in front of a farm"
+   },
+   {
+    "small": "photos/vermont/07-s.webp",
+    "large": "photos/vermont/07.webp",
+    "w": 1200,
+    "h": 1600,
+    "alt": "A laptop full of code at a cabin window at sunrise"
+   },
+   {
+    "small": "photos/vermont/08-s.webp",
+    "large": "photos/vermont/08.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A pink sunset over a river and a dirt road"
+   },
+   {
+    "small": "photos/vermont/09-s.webp",
+    "large": "photos/vermont/09.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A red maple beside a river"
+   },
+   {
+    "small": "photos/vermont/10-s.webp",
+    "large": "photos/vermont/10.webp",
+    "w": 1200,
+    "h": 1600,
+    "alt": "A snow-covered path between tall evergreens"
+   }
+  ]
+ },
+ {
+  "title": "Boston, during lockdown",
+  "when": "Mar – May 2020",
+  "photos": [
+   {
+    "small": "photos/boston-during-lockdown/01-s.webp",
+    "large": "photos/boston-during-lockdown/01.webp",
+    "w": 1200,
+    "h": 1600,
+    "alt": "An empty Quincy Market in black and white"
+   },
+   {
+    "small": "photos/boston-during-lockdown/02-s.webp",
+    "large": "photos/boston-during-lockdown/02.webp",
+    "w": 1200,
+    "h": 1600,
+    "alt": "A curved brick corner building on an empty street"
+   },
+   {
+    "small": "photos/boston-during-lockdown/03-s.webp",
+    "large": "photos/boston-during-lockdown/03.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Old pilings and sailboats in the harbor"
+   },
+   {
+    "small": "photos/boston-during-lockdown/04-s.webp",
+    "large": "photos/boston-during-lockdown/04.webp",
+    "w": 1199,
+    "h": 1599,
+    "alt": "The Custom House Tower above an empty street"
+   },
+   {
+    "small": "photos/boston-during-lockdown/05-s.webp",
+    "large": "photos/boston-during-lockdown/05.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A carousel with nobody on it"
+   },
+   {
+    "small": "photos/boston-during-lockdown/06-s.webp",
+    "large": "photos/boston-during-lockdown/06.webp",
+    "w": 1600,
+    "h": 1080,
+    "alt": "A blue fishing boat tied up at a pier"
+   }
+  ]
+ },
+ {
+  "title": "Bahia, Brazil",
+  "when": "Apr – May 2015",
+  "photos": [
+   {
+    "small": "photos/bahia-brazil/01-s.webp",
+    "large": "photos/bahia-brazil/01.webp",
+    "w": 960,
+    "h": 720,
+    "alt": "A curving beach and green bay seen from above"
+   },
+   {
+    "small": "photos/bahia-brazil/02-s.webp",
+    "large": "photos/bahia-brazil/02.webp",
+    "w": 960,
+    "h": 720,
+    "alt": "Pelourinho’s colonial street and church at dusk"
+   },
+   {
+    "small": "photos/bahia-brazil/03-s.webp",
+    "large": "photos/bahia-brazil/03.webp",
+    "w": 960,
+    "h": 720,
+    "alt": "A blue and white tile mural"
+   },
+   {
+    "small": "photos/bahia-brazil/04-s.webp",
+    "large": "photos/bahia-brazil/04.webp",
+    "w": 960,
+    "h": 720,
+    "alt": "Small boats at anchor under heavy clouds"
+   },
+   {
+    "small": "photos/bahia-brazil/05-s.webp",
+    "large": "photos/bahia-brazil/05.webp",
+    "w": 960,
+    "h": 720,
+    "alt": "The carved interior of a church"
+   },
+   {
+    "small": "photos/bahia-brazil/06-s.webp",
+    "large": "photos/bahia-brazil/06.webp",
+    "w": 960,
+    "h": 720,
+    "alt": "A cobbled square with a church at the end"
+   }
+  ]
+ },
+ {
+  "title": "Rio de Janeiro, Brazil",
+  "when": "Jun 2013 – Jun 2014",
+  "photos": [
+   {
+    "small": "photos/rio-de-janeiro-brazil/01-s.webp",
+    "large": "photos/rio-de-janeiro-brazil/01.webp",
+    "w": 1600,
+    "h": 1067,
+    "alt": "Paul on a rock high above Rio’s beaches"
+   },
+   {
+    "small": "photos/rio-de-janeiro-brazil/02-s.webp",
+    "large": "photos/rio-de-janeiro-brazil/02.webp",
+    "w": 1600,
+    "h": 1066,
+    "alt": "Sunrise behind Rio’s mountains"
+   },
+   {
+    "small": "photos/rio-de-janeiro-brazil/03-s.webp",
+    "large": "photos/rio-de-janeiro-brazil/03.webp",
+    "w": 1600,
+    "h": 1149,
+    "alt": "City lights around the bay at night, in black and white"
+   },
+   {
+    "small": "photos/rio-de-janeiro-brazil/04-s.webp",
+    "large": "photos/rio-de-janeiro-brazil/04.webp",
+    "w": 1600,
+    "h": 1067,
+    "alt": "Paul’s sneakers dangling high over a hillside neighborhood"
+   },
+   {
+    "small": "photos/rio-de-janeiro-brazil/05-s.webp",
+    "large": "photos/rio-de-janeiro-brazil/05.webp",
+    "w": 1296,
+    "h": 972,
+    "alt": "Ipanema beach with mountains in the haze"
+   },
+   {
+    "small": "photos/rio-de-janeiro-brazil/06-s.webp",
+    "large": "photos/rio-de-janeiro-brazil/06.webp",
+    "w": 960,
+    "h": 539,
+    "alt": "The sun low over the lagoon"
+   }
+  ]
+ },
+ {
+  "title": "Salta, Argentina",
+  "when": "Jun 2013",
+  "photos": [
+   {
+    "small": "photos/salta-argentina/01-s.webp",
+    "large": "photos/salta-argentina/01.webp",
+    "w": 1600,
+    "h": 1066,
+    "alt": "A loaded motorcycle parked in front of snowy mountains"
+   },
+   {
+    "small": "photos/salta-argentina/02-s.webp",
+    "large": "photos/salta-argentina/02.webp",
+    "w": 1600,
+    "h": 1066,
+    "alt": "An empty road running toward the Andes"
+   }
+  ]
+ },
+ {
+  "title": "Florianópolis, Brazil",
+  "when": "Apr 2013",
+  "photos": [
+   {
+    "small": "photos/florianopolis-brazil/01-s.webp",
+    "large": "photos/florianopolis-brazil/01.webp",
+    "w": 1600,
+    "h": 1067,
+    "alt": "A dog sitting on the beach, facing the camera"
+   },
+   {
+    "small": "photos/florianopolis-brazil/02-s.webp",
+    "large": "photos/florianopolis-brazil/02.webp",
+    "w": 1600,
+    "h": 1067,
+    "alt": "An orange and green wooden boat on the sand"
+   },
+   {
+    "small": "photos/florianopolis-brazil/03-s.webp",
+    "large": "photos/florianopolis-brazil/03.webp",
+    "w": 1600,
+    "h": 1067,
+    "alt": "A speedboat and yellow umbrellas along the shore"
+   },
+   {
+    "small": "photos/florianopolis-brazil/04-s.webp",
+    "large": "photos/florianopolis-brazil/04.webp",
+    "w": 1600,
+    "h": 1067,
+    "alt": "A long beach framed by trees"
+   },
+   {
+    "small": "photos/florianopolis-brazil/05-s.webp",
+    "large": "photos/florianopolis-brazil/05.webp",
+    "w": 1600,
+    "h": 1067,
+    "alt": "Clay pots of stew, rice and beans"
+   }
+  ]
+ },
+ {
+  "title": "Sri Lanka",
+  "when": "Aug 2007",
+  "photos": [
+   {
+    "small": "photos/sri-lanka/01-s.webp",
+    "large": "photos/sri-lanka/01.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A close portrait of a red-faced macaque"
+   },
+   {
+    "small": "photos/sri-lanka/02-s.webp",
+    "large": "photos/sri-lanka/02.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A green and red train in the hill country"
+   },
+   {
+    "small": "photos/sri-lanka/03-s.webp",
+    "large": "photos/sri-lanka/03.webp",
+    "w": 1600,
+    "h": 898,
+    "alt": "A herd of elephants beside a lake"
+   },
+   {
+    "small": "photos/sri-lanka/04-s.webp",
+    "large": "photos/sri-lanka/04.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Tea fields folding into misty valleys"
+   },
+   {
+    "small": "photos/sri-lanka/05-s.webp",
+    "large": "photos/sri-lanka/05.webp",
+    "w": 1200,
+    "h": 1600,
+    "alt": "Sigiriya rock above its water gardens"
+   },
+   {
+    "small": "photos/sri-lanka/06-s.webp",
+    "large": "photos/sri-lanka/06.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "Two red rambutans on the branch"
+   },
+   {
+    "small": "photos/sri-lanka/07-s.webp",
+    "large": "photos/sri-lanka/07.webp",
+    "w": 1600,
+    "h": 898,
+    "alt": "A row of Buddha statues in a cave temple"
+   },
+   {
+    "small": "photos/sri-lanka/08-s.webp",
+    "large": "photos/sri-lanka/08.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A macaque holding her baby"
+   },
+   {
+    "small": "photos/sri-lanka/09-s.webp",
+    "large": "photos/sri-lanka/09.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A waterfall splitting in two"
+   },
+   {
+    "small": "photos/sri-lanka/10-s.webp",
+    "large": "photos/sri-lanka/10.webp",
+    "w": 1600,
+    "h": 1200,
+    "alt": "A fresh tea shoot held between fingers"
+   },
+   {
+    "small": "photos/sri-lanka/11-s.webp",
+    "large": "photos/sri-lanka/11.webp",
+    "w": 1200,
+    "h": 1600,
+    "alt": "An elephant bathing in a river"
+   },
+   {
+    "small": "photos/sri-lanka/12-s.webp",
+    "large": "photos/sri-lanka/12.webp",
+    "w": 1600,
+    "h": 898,
+    "alt": "Palm trees against a pink sunset"
+   }
+  ]
+ }
+]

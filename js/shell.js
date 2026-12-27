@@ -43,7 +43,7 @@
     aoe2: 'https://aoe.paulsena.com/', 'mardi-gras': 'https://www.ashevillemardigras.org/',
     github: 'https://github.com/paulsena', linkedin: 'https://www.linkedin.com/in/paulsena', resume: 'Paul%20Senatillaka%20Online%20Resume.pdf',
   };
-  const SECTIONS = ['about', 'work', 'skills', 'projects', 'reviews', 'contact'];
+  const SECTIONS = ['about', 'work', 'skills', 'projects', 'reviews', 'photos', 'contact'];
   const log = [];
   let at = 0, greeted = false;
 
@@ -55,7 +55,7 @@
     help: ['list the commands', () => say(Object.entries(CMDS).filter(([, c]) => c[0]).map(([n, c]) => n.padEnd(10) + c[0]).join('\n'))],
     whoami: ['the short version', () => say('Paul Senatillaka. Senior software engineer at CrowdStrike, in Asheville, NC.\nBackend services, APIs, data pipelines, cloud security. Bass guitar.')],
     ls: ['list sections, or: ls projects', (a) => say(/^(~\/)?projects\/?$/.test(a[0] || '') ? Object.keys(LINKS).slice(0, 8).join('  ') : SECTIONS.join('  '))],
-    cat: ['go to a section, like: cat work', (a) => { const s = (a[0] || '').replace(/\.\w+$/, ''); if (!s) say('usage: cat <section>', 'err'); else if (SECTIONS.includes(s) || s === 'photos') show(s) ? say(`Showing ${s}.`) : say(`cat: ${a[0]}: nothing here yet`, 'err'); else say(`cat: ${a[0]}: No such file or directory`, 'err'); }],
+    cat: ['go to a section, like: cat work', (a) => { const s = (a[0] || '').replace(/\.\w+$/, ''); if (!s) say('usage: cat <section>', 'err'); else if (SECTIONS.includes(s)) show(s) ? say(`Showing ${s}.`) : say(`cat: ${a[0]}: nothing here yet`, 'err'); else say(`cat: ${a[0]}: No such file or directory`, 'err'); }],
     open: ['open a project or link, like: open beer-pong', (a) => { const u = Object.hasOwn(LINKS, a[0]) && LINKS[a[0]]; if (u) { say(`Opening ${a[0]}.`); window.open(u, '_blank', 'noopener'); } else say(`open: try one of: ${Object.keys(LINKS).join(', ')}`, 'err'); }],
     resume: ['open the PDF', () => CMDS.open[1](['resume'])],
     mail: ['how to reach me', () => say(mail)],
@@ -114,25 +114,25 @@
     if (!albums.length) return;
     const box = $('#albums'), all = [];
     const view = document.createElement('dialog'); view.className = 'viewer'; view.setAttribute('aria-label', 'Photo');
-    const big = new Image(), row = document.createElement('div'); let i = 0;
-    const go = (n) => { i = (n + all.length) % all.length; big.src = all[i].large; big.alt = all[i].alt; };
+    const big = new Image(), row = document.createElement('div'), note = document.createElement('p'); let i = 0;
+    const go = (n) => { i = (n + all.length) % all.length; big.src = all[i].large; big.alt = all[i].alt; note.textContent = all[i].note; };
     for (const [label, fn] of [['previous', () => go(i - 1)], ['close', () => view.close()], ['next', () => go(i + 1)]]) {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'btn'; b.textContent = label; b.onclick = fn; row.append(b);
     }
-    view.append(big, row); document.body.append(view);
+    view.append(big, note, row); document.body.append(view);
     view.onclick = (e) => { if (e.target === view) view.close(); };
     view.onkeydown = (e) => { if (e.key === 'ArrowLeft') go(i - 1); if (e.key === 'ArrowRight') go(i + 1); };
     for (const al of albums) {
-      const d = document.createElement('div'), h = document.createElement('h3'), g = document.createElement('div');
-      d.className = 'album'; g.className = 'shots'; h.textContent = al.title;
-      al.photos.forEach((p, k) => {
-        const n = all.push({ large: p.large, alt: `${al.title}, photo ${k + 1}` }) - 1;
+      const d = document.createElement('li'), h = document.createElement('h3'), w = document.createElement('p'), g = document.createElement('div');
+      w.className = 'when'; w.textContent = al.when; g.className = 'shots'; h.textContent = al.title;
+      al.photos.forEach((p) => {
+        const n = all.push({ large: p.large, alt: p.alt, note: `${al.title}, ${al.when}` }) - 1;
         const b = document.createElement('button'), im = new Image(p.w, p.h);
         b.type = 'button'; b.style.setProperty('--r', (p.w / p.h).toFixed(3));
         im.loading = 'lazy'; im.src = p.small; im.alt = all[n].alt;
         b.append(im); b.onclick = () => { go(n); view.showModal(); }; g.append(b);
       });
-      d.append(h, g); box.append(d);
+      d.append(h, w, g); box.append(d);
     }
     $('#photos').hidden = false; $('.bar a[href="#photos"]').hidden = false;
     if (location.hash === '#photos') show('photos');

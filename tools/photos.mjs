@@ -1,45 +1,69 @@
-// Copies public Google Photos albums into photos/ and lists them in photos/albums.json.
+// Builds the photo timeline: copies chosen photos from shared Google Photos
+// albums into photos/ and lists them, newest stop first, in photos/albums.json.
 //
-//   1. In Google Photos, open an album, choose Share, then Create link.
-//   2. Add it to tools/albums.txt as:  https://photos.app.goo.gl/xxxx  Sicily
-//   3. npm install --no-save sharp && node tools/photos.mjs
+//   npm install --no-save sharp && node tools/photos.mjs
 //
+// It reads tools/albums.local.json, which git ignores because anyone with an
+// album link can open the whole album, not just the photos chosen here:
+//
+//   [{ "title": "Salta, Argentina",
+//      "links": ["https://photos.app.goo.gl/xxxx"],
+//      "pick": { "<end of the photo's id>": "Alt text", ... } }]
+//
+// Leave out "pick" to list an album's photo ids. Dates come from Google Photos.
 // Photos are re-encoded, so location and camera details are dropped.
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
-const PER_ALBUM = Number(process.env.PER_ALBUM || 24);
 const root = new URL('../', import.meta.url);
-const list = (await readFile(new URL('tools/albums.txt', root), 'utf8')).split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
-const albums = [];
+const stops = JSON.parse(await readFile(new URL('tools/albums.local.json', root), 'utf8'));
+const ITEM = /\["(AF1Qip[\w-]+)",\["(https:\/\/lh3\.googleusercontent\.com\/[^"]+)",\d+,\d+.*?\],(\d{12,13}),"[^"]*",(-?\d+),\d{12,13}/gs;
+const month = (t) => new Date(t).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
-for (const line of list) {
-  const [link, ...words] = line.split(/\s+/);
-  const title = words.join(' ');
-  if (!title || !/^https:\/\/(photos\.app\.goo\.gl|photos\.google\.com\/share)\//.test(link)) throw new Error(`Expected "<Google Photos link> <title>", got: ${line}`);
+async function readAlbum(link) {
+  if (!/^https:\/\/(photos\.app\.goo\.gl|goo\.gl\/photos|photos\.google\.com\/share)\//.test(link)) throw new Error(`Not a Google Photos link: ${link}`);
   const res = await fetch(link);
   const html = await res.text();
-  // Each item in the page's data looks like ["<id>",["https://lh3.googleusercontent.com/pw/...",<w>,<h>
-  const found = [...html.matchAll(/\["(https:\/\/lh3\.googleusercontent\.com\/pw\/[\w-]+)",(\d+),(\d+)/g)];
-  const urls = [...new Set(found.map((m) => m[1]))].slice(0, PER_ALBUM);
-  if (!res.ok || !urls.length) throw new Error(`No photos found at ${link}. Is link sharing on?`);
+  const items = new Map();
+  for (const [, id, url, taken, offset] of html.matchAll(ITEM)) items.set(id, { id, url, taken: Number(taken) + Number(offset) });
+  if (!res.ok || !items.size) throw new Error(`No photos found at ${link}. Is link sharing on?`);
+  return [...items.values()];
+}
 
-  const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const albums = [];
+for (const { title, links, pick } of stops) {
+  const all = (await Promise.all(links.map(readAlbum))).flat();
+  if (!pick) {
+    console.log(`${title}:`);
+    for (const p of all) console.log(`  ${p.id.slice(-10)}  ${new Date(p.taken).toISOString().slice(0, 10)}  ${p.url}=w600`);
+    continue;
+  }
+  const slug = title.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const dir = new URL(`photos/${slug}/`, root);
   await rm(dir, { recursive: true, force: true });
   await mkdir(dir, { recursive: true });
   const photos = [];
-  for (const [i, url] of urls.entries()) {
-    const img = await fetch(`${url}=w1800-h1800`);
-    if (!img.ok) throw new Error(`Could not download photo ${i + 1} of ${title}`);
-    const data = Buffer.from(await img.arrayBuffer());
-    const n = String(i + 1).padStart(2, '0');
-    const big = await sharp(data).rotate().webp({ quality: 80 }).toFile(fileURLToPath(new URL(`${n}.webp`, dir)));
-    await sharp(data).rotate().resize({ height: 460 }).webp({ quality: 74 }).toFile(fileURLToPath(new URL(`${n}-s.webp`, dir)));
-    photos.push({ small: `photos/${slug}/${n}-s.webp`, large: `photos/${slug}/${n}.webp`, w: big.width, h: big.height });
+  for (const [id, alt] of Object.entries(pick)) {
+    const item = all.find((p) => p.id.endsWith(id));
+    if (!item) throw new Error(`${title}: no photo ends in ${id}`);
+    const res = await fetch(`${item.url}=w1600-h1600`);
+    if (!res.ok) throw new Error(`${title}: could not download ${id}`);
+    const data = Buffer.from(await res.arrayBuffer());
+    const n = String(photos.length + 1).padStart(2, '0');
+    const save = (img, name) => img.toFile(fileURLToPath(new URL(name, dir)));
+    const big = await save(sharp(data).rotate().webp({ quality: 76 }), `${n}.webp`);
+    await save(sharp(data).rotate().resize({ height: 440 }).webp({ quality: 72 }), `${n}-s.webp`);
+    photos.push({ small: `photos/${slug}/${n}-s.webp`, large: `photos/${slug}/${n}.webp`, w: big.width, h: big.height, alt });
   }
-  albums.push({ title, photos });
-  console.log(`${title}: ${photos.length} photos`);
+  const times = all.map((p) => p.taken);
+  let from = month(Math.min(...times));
+  const to = month(Math.max(...times));
+  if (from !== to && from.slice(-4) === to.slice(-4)) from = from.slice(0, 3);
+  albums.push({ title, when: from === to ? from : `${from} – ${to}`, latest: Math.max(...times), photos });
+  console.log(`${title}, ${albums.at(-1).when}: ${photos.length} photos`);
 }
-await writeFile(new URL('photos/albums.json', root), JSON.stringify(albums, null, 1) + '\n');
+if (albums.length) {
+  albums.sort((a, b) => b.latest - a.latest);
+  await writeFile(new URL('photos/albums.json', root), JSON.stringify(albums.map(({ latest, ...a }) => a), null, 1) + '\n');
+}
