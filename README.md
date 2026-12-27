@@ -1,26 +1,19 @@
-# [Start Bootstrap](http://startbootstrap.com/) - [Landing Page](http://startbootstrap.com/template-overviews/landing-page/)
+# paulsena.com
 
-[Landing Page](http://startbootstrap.com/template-overviews/landing-page/) is a multipurpose landing page template for [Bootstrap](http://getbootstrap.com/) created by [Start Bootstrap](http://startbootstrap.com/).
+My personal site and résumé. Plain HTML, CSS and JavaScript with no build step, served by GitHub Pages from `master`.
 
-## Getting Started
+The background is Conway's Game of Life coupled to a toy bubble chamber. Collisions throw out charged particles, a magnetic field curls them, and where one stops it seeds a Life pattern. The name in the header is made of Life cells, so `./evolve` can hand it to Conway's rules. Press `/` for a shell.
 
-To use this template, choose one of the following options to get started:
-* Download the latest release on Start Bootstrap
-* Fork this repository on GitHub
+| Path | What it is |
+|---|---|
+| `index.html` | All the content |
+| `css/site.css` | Styles for both themes, and the print layout used for the PDF |
+| `js/field.js` | The Life and particle simulation |
+| `js/shell.js` | Status bar, shell and photo albums |
+| `tools/photos.mjs` | Copies public Google Photos albums into `photos/` |
+| `tools/render.mjs` | Regenerates the PDF résumé and `img/og.png` from the page |
+| `lmkytfy/` | An old joke, left alone |
 
-## Bugs and Issues
+To preview, run `python3 -m http.server 8123` and open http://127.0.0.1:8123. After changing the work history, run `tools/render.mjs` so the PDF matches.
 
-Have a bug or an issue with this template? [Open a new issue](https://github.com/IronSummitMedia/startbootstrap-landing-page/issues) here on GitHub or leave a comment on the [template overview page at Start Bootstrap](http://startbootstrap.com/template-overviews/landing-page/).
-
-## Creator
-
-Start Bootstrap was created by and is maintained by **David Miller**, Managing Parter at [Iron Summit Media Strategies](http://www.ironsummitmedia.com/).
-
-* https://twitter.com/davidmillerskt
-* https://github.com/davidtmiller
-
-Start Bootstrap is based on the [Bootstrap](http://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
-
-## Copyright and License
-
-Copyright 2013-2015 Iron Summit Media Strategies, LLC. Code released under the [Apache 2.0](https://github.com/IronSummitMedia/startbootstrap-landing-page/blob/gh-pages/LICENSE) license.
+Fonts are [Departure Mono](https://departuremono.com) and [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk), both under the SIL Open Font License.

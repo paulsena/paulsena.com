@@ -1,413 +1,244 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Personal portfolio site of Paul Senatillaka">
-    <meta name="author" content="Paul Senatillaka">
-
-    <title>PaulSena.com</title>
-
-    <!-- Bootstrap Core CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link href="css/landing-page.css" rel="stylesheet">
-
-    <!-- Custom Fonts -->
-    <link href="font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-    <!--<link href="css/fonts.css" rel="stylesheet" type="text/css">-->
-
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paul Senatillaka, senior backend engineer</title>
+<meta name="description" content="Paul Senatillaka is a senior backend engineer in Asheville, NC. APIs, ad platforms, data pipelines and observability, including eight years at KAYAK.">
+<meta name="theme-color" content="#0c2027">
+<link rel="canonical" href="https://paulsena.com/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Paul Senatillaka, senior backend engineer">
+<meta property="og:description" content="APIs, ad platforms, data pipelines and observability. Also: a name you can knock over and hand to Conway's Game of Life.">
+<meta property="og:url" content="https://paulsena.com/">
+<meta property="og:image" content="https://paulsena.com/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Paul Senatillaka","url":"https://paulsena.com/","jobTitle":"Senior Backend Engineer","address":{"@type":"PostalAddress","addressLocality":"Asheville","addressRegion":"NC"},"alumniOf":"University of Massachusetts Lowell","sameAs":["https://github.com/paulsena","https://www.linkedin.com/in/paulsena"]}
+</script>
 </head>
+<body>
+<a class="skip" href="#work">Skip to work history</a>
+<canvas id="field" aria-hidden="true"></canvas>
 
-<body data-spy="scroll" data-target=".navbar-default" >
-
-    <!-- Navigation -->
-    <nav class="navbar navbar-default navbar-fixed-top topnav" role="navigation">
-        <div class="container topnav">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand topnav" href="./index.html">Paul Sena.com</a>
-            </div>
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-                <ul class="nav navbar-nav navbar-right">
-                    <li>
-                        <a href="./index.html#about">About Me</a>
-                    </li>
-                    <li>
-                        <a href="./projects.html">Projects</a>
-                    </li>
-                    <li>
-                        <a href="./photos.html">Travel Photography</a>
-                    </li>
-                    <li>
-                        <a href="http://paulsena.tumblr.com" target="_blank">Blog</a>
-                    </li>
-                    <li>
-                        <a href="#contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
-            <!-- /.navbar-collapse -->
-        </div>
-        <!-- /.container -->
-    </nav>
-
-
-    <!-- Header -->
-    <div class="intro-header">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="intro-message">
-                        <h1>Create. &nbsp Love. &nbsp Experience. &nbsp Explore.</h1>
-                        <br/>
-                        <br/>
-                        <br/>
-                        <img src="img/profile.jpg" class="img-circle"/ width="150px">
-                        <h3>The personal site of Paul Senatillaka</h3>
-                        <hr class="intro-divider">
-                        <ul class="list-inline intro-social-buttons">
-                            <li>
-                                <a href="https://github.com/paulsena" class="btn btn-default btn-lg" target="_blank"><i class="fa fa-github fa-fw"></i> <span class="network-name">Github</span></a>
-                            </li>
-                            <li>
-                                <a href="https://www.linkedin.com/in/paulsena" class="btn btn-default btn-lg" target="_blank"><i class="fa fa-linkedin fa-fw"></i> <span class="network-name">Linkedin</span></a>
-                            </li>
-                            <li>
-                                <a href="https://twitter.com/paulsena" class="btn btn-default btn-lg" target="_blank"><i class="fa fa-twitter fa-fw"></i> <span class="network-name">Twitter</span></a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- /.container -->
-
+<main>
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="prompt" data-quiet><span class="ps1">paul@asheville:~$</span> whoami</p>
+    <h1><span class="h1-text">Paul Senatillaka</span><span id="name" aria-hidden="true"></span></h1>
+    <div class="intro" data-quiet>
+      <p class="lede">Senior backend engineer. I build the APIs, ad platforms and data pipelines behind products people use at scale, and the dashboards that say when something’s about to break.</p>
+      <p class="actions">
+        <a class="btn btn-main" href="#work">See my work</a>
+        <a class="btn" href="Paul%20Senatillaka%20Online%20Resume.pdf">Résumé (PDF)</a>
+        <button class="btn js-only" type="button" data-run="evolve">./evolve my name</button>
+      </p>
+      <p class="hint js-only motion-only"><span class="mouse-only">Push the letters around with your pointer. Click any empty space to collide some particles.</span><span class="touch-only">Tap any empty space to collide some particles.</span></p>
     </div>
-    <!-- /.intro-header -->
+  </div>
+</header>
 
-    <!-- Page Content -->
-
-	
-    <div class="content-section-b" id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 col-xs-12">
-                    <br/>
-                    <br/>
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">About Me</h2>
-                    <br/>
-                    <p class="lead">Software developer, musician, traveler, photographer.</p>
-                    <p >Hi, I'm Paul.  I'm a passionate software developer and tech enthusiast that loves my craft.  In the past I've specalized in Mid and Back end development in Javascript, C#, and Java.  I'm also an expert in Integration and Web Services (SOA). Currently, I'm interested in learning Big Data and Javascript frameworks (Node.js, Angluar).  I've also always had a side passion for electronics based projects and robotics.  My future learning topics include AI, ML, and NLP.</p>
-                    <p>Ever since I was a kid, I've been fascinated with science, technology, and how things work. I started programming with Qbasic when I was 13 years old and making some interesting games. In high school I joined FIRST Robotics and was engaged in bot competitions. In 2005, I started working in the Computer industry as QA software tester and moved my way up to developer and consultant. In 2009, I went back to University of Massachusetts as a non traditional full time day student (while working) to finish my B.S. in CS degree and graduated in 2012 with honors which was a great accomplishment for me. Another great acomplishment for me during that time was joining the crew team my last semester. I was an old dude rowing in a boat competitvely, never have done it before, with kids years youngers than me. These days with my free time outside of work, I'm always tinkering with some new tech framework or coding side project, attending hackathons and meetup.com events, and writing ideas in my journal, dreaming of creating my own startup someday.</p>
-                    <p>Some other things about me:
-                    <ul style="list-style-type:circle">
-                    	<li><b>I'm a bass guitarist.</b> I've been in various bands over the years, writing original music and performing in dozens of Boston venues.</li>
-                    	<li><b>I'm a travel junkie.</b> I've lived overseas for almost a year and a half in South American and Europe with nothing but a carry on bag and my laptop.</li>
-                    	<li><b>I'm a language enthusiast</b>; During my overseas living, I found my passion for communicating in local tounge. Through a basic instinct of not starving to death, internet self teachings, and trial n' error of making a fool of myself to locals, I learned. I'm currently conversational in Portuguese, and basic in Italian. <i>"If you talk to a man in a language he understands, that goes to his head. If you talk to him in his language, that goes to his heart." - Nelson Mandela.</i> </li>
-                    	<li><b>I'm a motorcycle gear head.</b> I have been riding on two wheels since I was 12, starting with mopeds. My first vehicle was a motorcycle not a car when I turned 18! It was an old 1986 Honda Interceptor VF500F, a legend of a bike. Recently, I just switched to my first cruiser and am loving it!</li>
-                    	<li><b>I'm a wanna be photographer.</b> I discovered I might have an eye for the hobby after traveling to Sri Lanka and taking some really nice <a href="https://picasaweb.google.com/112631592343673409054/SriLankaScenery?authuser=0&feat=directlink" target="_blank">composition shots</a> with a simple point and shoot. For my South American travels, I bought a DSLR and have loved it ever since! I day dream of being a photographer for National Geographic, traveling to remote locations to get that perfect shot.</li>
-                    	<li><b>I'm a fitness rat.</b> I started by winning a free year membership to a local gym through a body re-composition challenge in 09'. I dropped 8% body fat in two months. I was instantly hooked and loved the feeling of eating healthier and heavy compound movement lifts. I spent hours consuming every bit of bro science on the internet I could. Since then, I've laxed up a little on the diet because I love food too much ;)</li>
-                    </ul>
-                    </p>
-                    <br/>
-
-					<div class="container" id="testimonials-row">		
-						<div class="row">
-							<div class="col-md-12 column">				
-								<h2 class="page-header"><small>LinkedIn Testimonials</small></h2>
-								<div class="carousel slide" id="testimonials-rotate" data-ride="carousel">
-									<div class="carousel-inner" role="listbox">
-										<div class="item active">							
-											<div class="col-md-2"><img alt="" src="https://media.licdn.com/mpr/mpr/shrinknp_100_100/p/2/000/032/0d9/3a727c6.jpg"   class="img-circle img-responsive"/></div>
-											<div class="testimonials  col-md-10">
-											<blockquote cite="https://www.linkedin.com/in/paulsena">
-											    <p><img src="img/laquo.png"/> Innovative, consistent, and knowledgeable that's how I would describe Paul. As a project manager when I look to assemble a project team, of course I want the "A" team. You quickly find that the best of the best are always over allocated. Paul was consistently 100% utilized. That speaks volume when every PM requests a particular resource. Our success is predicated on the experience, the flexibility, and the ability of our team members to solve customer problems. Paul is head and shoulders above the pack. I've managed over 80 project implementations, Paul has been on several of them and delivered every time. I strongly recommend Paul.</p>
-											    <p class="quoteCite">- Hank H. Project Manager - Fruition Partners</p>
-											</blockquote>
-											</div>
-											<div class="clearfix"></div>
-										</div>
-										<div class="item">						
-											<div class="col-md-2"><img alt="" src="https://media.licdn.com/mpr/mpr/shrinknp_100_100/p/2/000/08e/2e5/252c603.jpg"   class="img-circle img-responsive"/></div>
-											<div class="testimonials  col-md-10">
-				 								<blockquote cite="https://www.linkedin.com/in/paulsena">
-													<p><img src="img/laquo.png"/> I've had an opportunity to work with Paul while he was part of integrations group at Fruition. Paul, brought a certain furious energy to his role, building the group and bringing in results from the get-go. In addition, he maintained an infectious enthusiasm that helped raise the overall tempo within the organization. He will be an asset to any team he's a part of. Plus, he's nice guy and a pleasure to work with.</p>
-													<p class="quoteCite">- Amit R. Senior Architect - Fruition Partners</p>
-												</blockquote>		
-											</div>
-
-											<div class="clearfix"></div>
-										</div>
-										<div class="item">
-											<div class="col-md-2"><img alt="" src="https://media.licdn.com/mpr/mpr/shrinknp_100_100/AAEAAQAAAAAAAAMkAAAAJDFlODZhMWVmLTdjMjAtNGQ2Zi1iNWE4LWI2MDFjN2Y2NTE4Yg.jpg"   class="img-circle img-responsive"/></div>
-											<div class="testimonials  col-md-10">
-				 								<blockquote cite="https://www.linkedin.com/in/paulsena">
-													<p><img src="img/laquo.png"/> Paul is a great team player. He contributes, aids and guides his teams to success. His technical skills are top notch and his attitude is always positive. Paul is great with clients because he is engaging, enthusiastic and speaks with confidence. I really hope our paths cross again down the line.</p>
-													<p class="quoteCite">- Dustin M. Team Lead / Architect - Fruition Partners</p>
-												</blockquote>			 
-											</div>
-			 
-											<div class="clearfix"></div>
-										</div>
-										<div class="item">
-											<div class="col-md-2"><img alt="" src="https://media.licdn.com/mpr/mpr/shrinknp_100_100/p/3/000/017/121/0803c62.jpg"   class="img-circle img-responsive"/></div>
-											<div class="testimonials  col-md-10">
-				 								<blockquote cite="https://www.linkedin.com/in/paulsena">
-													<p><img src="img/laquo.png"/> Paul possess all the qualities you would expect from a elite level product developer. He has shown great skill and creativity as part of our software R&D team and would be an asset.</p>
-													<p class="quoteCite">- Paul R. Director - Fruition Partners</p>
-												</blockquote>			 
-											</div>
-			 
-											<div class="clearfix"></div>
-										</div>
-										<div class="item">
-											<div class="col-md-2"><img alt="" src="https://media.licdn.com/mpr/mpr/shrinknp_100_100/p/2/005/0b8/0fe/07df704.jpg"   class="img-circle img-responsive"/></div>
-											<div class="testimonials  col-md-10">
-				 								<blockquote cite="https://www.linkedin.com/in/paulsena">
-													<p><img src="img/laquo.png"/> Paul and I first worked together at Zantaz and from that experience I recruited him to work with me at McGladrey. Considering that Zantaz was a mature product company and McGladrey a mature consulting company, Paul's ability to work in both environments is itself impressive. Beyond that, Paul is an exceptionally bright and talented developer. He has a passion for solving problems and learning new technologies and is an amazingly quick learner. Paul is affable and easy to work with. He does a great job of balancing direct feedback with being a team player. Paul is a high quality professional, and more importantly a high quality person, and one that I highly recommend.</p>
-													<p class="quoteCite">- Jack N. Director of Information Management - McGladrey</p>
-												</blockquote>				 		 
-											</div>
-			 
-											<div class="clearfix"></div>
-										</div>
-										<div class="item">
-											<div class="col-md-2"><img alt="" src="https://media.licdn.com/mpr/mpr/shrinknp_100_100/p/2/000/0fb/243/346cb3a.jpg"   class="img-circle img-responsive"/></div>
-											<div class="testimonials  col-md-10">
-				 								<blockquote cite="https://www.linkedin.com/in/paulsena">
-													<p><img src="img/laquo.png"/> I worked directly with Paul and both Autonomy/Zantaz and McGladrey. Both times I was thoroughly impressed with Paul's ability to handle any task that is thrown at him. He is an extremely quick learner and has a vast breadth of software engineering skills. He is able to communicate very complex technical topics to a broad, sometime less technical, audience. If my company were to open a development position fitting a sub-set Paul's skills, I would not hesitate to reach out to him and try to hire him.</p>
-													<p class="quoteCite">- Michael W. Senior Software Engineer - McGladrey</p>
-												</blockquote>				 		 
-											</div>
-			 
-											<div class="clearfix"></div>
-										</div>	
-										<div class="item">
-											<div class="col-md-2"><img alt="" src="https://media.licdn.com/mpr/mpr/shrinknp_100_100/p/1/005/008/1ce/31c29c3.jpg"   class="img-circle img-responsive"/></div>
-											<div class="testimonials  col-md-10">
-				 								<blockquote cite="https://www.linkedin.com/in/paulsena">
-													<p><img src="img/laquo.png"/> Of the many attributes I’d associate Paul with, the one that instantly comes to mind is “reliable.” During our time together at McGladrey, Paul dedicated himself to further developing his skill-set through the various complex tasks that he was assigned. Throughout a number of customer engagements, he was considered a core member of the team, always providing a deliverable that exceeded expectations. His willingness to take on new technology, to ultimately provide the best product possible, was always met with open arms.</p>
-													<p class="quoteCite">- Bailey E. Senior Software Engineer - McGladrey</p>
-												</blockquote>				 		 
-											</div>
-			 
-											<div class="clearfix"></div>
-										</div>	
-										<div class="item">
-											<div class="col-md-2"><img alt="" src="https://media.licdn.com/mpr/mpr/shrinknp_100_100/p/5/000/220/18e/3443c2f.jpg"   class="img-circle img-responsive"/></div>
-											<div class="testimonials  col-md-10">
-				 								<blockquote cite="https://www.linkedin.com/in/paulsena">
-													<p><img src="img/laquo.png"/> I worked with Paul at McGladrey. He wrote integrations to our ERP software. Paul was able to bridge the gap between my non-technical design with the actual programming required to make it work. From a personal perspective, I find Paul to be fun, friendly, easy going and a very hard worker. I highly recommend Paul and would be happy to be a future reference.</p>
-													<p class="quoteCite">- Gail S. Manager - McGladrey</p>
-												</blockquote>				 		 
-											</div>
-			 
-											<div class="clearfix"></div>
-										</div>								
-									</div> 	
-									<!-- Controls -->
-									<a class="left carousel-control" href="#testimonials-rotate" role="button" data-slide="prev">
-									  <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-									  <span class="sr-only">Previous</span>
-									</a>
-									<a class="right carousel-control" href="#testimonials-rotate" role="button" data-slide="next">
-									  <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-									  <span class="sr-only">Next</span>
-									</a>
-									<ol class="carousel-indicators">
-										<li class="active" data-slide-to="0" data-target="#testimonials-rotate"></li>
-										<li data-slide-to="1" data-target="#testimonials-rotate"></li>
-										<li data-slide-to="2" data-target="#testimonials-rotate"></li>
-										<li data-slide-to="3" data-target="#testimonials-rotate"></li>
-										<li data-slide-to="4" data-target="#testimonials-rotate"></li>
-										<li data-slide-to="5" data-target="#testimonials-rotate"></li>
-										<li data-slide-to="6" data-target="#testimonials-rotate"></li>
-										<li data-slide-to="7" data-target="#testimonials-rotate"></li>
-									</ol>
-								</div>
-							</div>
-						</div>
-					</div>
-					<!--end of Testimonials-->
-                </div>
-            </div>
-        </div>
-        <!-- /.container -->
+<section class="pane" id="about" aria-labelledby="h-about">
+  <div class="pane-head"><h2 id="h-about">About</h2><code>cat about.md</code></div>
+  <div class="about">
+    <div class="prose">
+      <p>I’ve worked in software since 2006. I started in QA, got promoted into development by showing I could code, and finished my computer science degree while working full time. Since then I’ve built ad systems, search APIs and more than 25 enterprise integrations.</p>
+      <p>I like the parts of backend work that other people depend on and rarely see: a response that’s 30% smaller, a pipeline that finishes, an alert that fires before the customer notices.</p>
+      <p>I wrote my first games in QBasic at 13 and joined FIRST Robotics in high school. Now I’m the lead software mentor for a high school robotics team here in Asheville.</p>
     </div>
-    <!-- /.content-section-b -->
+    <figure class="portrait">
+      <img src="img/paul.webp" width="400" height="400" alt="Paul smiling in the sun, with a Greek temple behind him">
+    </figure>
+    <dl class="facts">
+      <div><dt>Based in</dt><dd>Asheville, NC</dd></div>
+      <div><dt>Plays</dt><dd>Bass guitar, in bands</dd></div>
+      <div><dt>Speaks</dt><dd>English, conversational Portuguese</dd></div>
+      <div><dt>Rides</dt><dd>Motorcycles and mountain bikes</dd></div>
+      <div><dt>Fosters</dt><dd>Animals, for the local shelter</dd></div>
+    </dl>
+  </div>
+</section>
 
-    <div class="content-section-a" id="projects">
-            
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-5 col-sm-6">
-                    <br/>
-                    <br/>
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Projects</h2>
-                    <p class="lead">A various assembly of personal and academic projects.<br/>
-                        Software, Electronic, and Music.</p>
-                    <a class="btn btn-primary" href="projects.html">Projects Page</a>
-                </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
-                    <img class="img-responsive" src="img/projects/officehud.png" alt="">
-                </div>
-            </div>
+<section class="pane" id="work" aria-labelledby="h-work">
+  <div class="pane-head"><h2 id="h-work">Work</h2><code>git log --graph career</code></div>
+  <ol class="graph">
+    <li>
+      <h3>Senior Engineer, Ads <span class="at">KAYAK</span></h3>
+      <p class="when">Jul 2018 – Oct 2023, remote</p>
+      <ul>
+        <li>One of three backend developers who built the next version of KAYAK’s ads platform from the ground up. Travel partners use it to manage millions of dollars in ad spend.</li>
+        <li>Built reporting consoles, metric frameworks, budget optimization, forecasting based on data science models, and async validation of very large bidding files.</li>
+        <li>Led the company-wide move to SignalFx and Splunk observability, then became its developer advocate at the COO’s request.</li>
+        <li>Led new ETL pipelines that bring millions of ad performance records from AWS data lakes, Vertica and Snowflake into MySQL.</li>
+        <li>Found and patched critical security holes in public APIs, and led the company’s OpenAPI standards.</li>
+      </ul>
+      <p class="tech">Java, TypeScript, Python, Spring, Airflow, Kafka, Redis, Hadoop, Vertica, Snowflake</p>
+    </li>
+    <li>
+      <h3>Senior Engineer, API <span class="at">KAYAK</span></h3>
+      <p class="when">Sep 2015 – Jul 2018, Boston</p>
+      <ul>
+        <li>One of four developers running the web services behind KAYAK’s iOS, Android and mobile web apps.</li>
+        <li>Refactored the search APIs for speed and cut response size by up to 30%.</li>
+        <li>Led work on segmented flight search, flight tracking, seat selection at checkout and new fare classes.</li>
+        <li>Led API security, rate limiting and metering standards. Hired and mentored new engineers.</li>
+      </ul>
+      <p class="tech">Java, Spring, Redis, GraphQL, OpenAPI, Hadoop, Hive</p>
+    </li>
+    <li>
+      <h3>Senior Engineer and Integrations Team Lead <span class="at">Fruition Partners (now DXC)</span></h3>
+      <p class="when">May 2011 – Apr 2015, remote</p>
+      <ul>
+        <li>Lead developer on more than 25 integrations between ServiceNow and enterprise systems, for clients including Coca-Cola, Johnson &amp; Johnson and Home Depot.</li>
+        <li>Lead developer of a self-service portal for HR, legal and IT that was sold as a product.</li>
+        <li>Built a Qualys integration that became a new source of revenue. Spoke and taught at industry conferences for two years.</li>
+      </ul>
+      <p class="tech">JavaScript, REST, SOAP, SAML, OAuth</p>
+    </li>
+    <li class="branch"><i aria-hidden="true"></i>
+      <h3>BS Computer Science, cum laude <span class="at">UMass Lowell</span></h3>
+      <p class="when">Sep 2009 – Dec 2012, full time while working</p>
+      <p>Dean’s List, two Lefebvre Memorial Scholarships, IEEE club, and a season on the rowing team.</p>
+    </li>
+    <li>
+      <h3>Software Engineer, Consultant <span class="at">RSM McGladrey</span></h3>
+      <p class="when">Feb 2009 – May 2011, Boston</p>
+      <p>Built web apps and integrations for mid-market companies, and was sole developer of a real-time alerting proof of concept for Massachusetts commuter rail.</p>
+      <p class="tech">C#, .NET MVC, WCF, SQL</p>
+    </li>
+    <li>
+      <h3>Software Engineer <span class="at">Isobar / iProspect</span></h3>
+      <p class="when">Apr 2008 – Feb 2009, Boston</p>
+      <p>Built the services behind an in-house tool that modeled and optimized search keyword bids.</p>
+      <p class="tech">Java, J2EE, JBoss, Matlab</p>
+    </li>
+    <li>
+      <h3>QA, then Junior Software Engineer <span class="at">Zantaz / Autonomy</span></h3>
+      <p class="when">Aug 2006 – Apr 2008, Boston</p>
+      <p>Ran installer testing for legal document software, then was promoted to the development team.</p>
+      <p class="tech">Java, JBoss, SQL</p>
+    </li>
+  </ol>
+</section>
 
-        </div>
-        <!-- /.container -->
+<section class="pane" id="skills" aria-labelledby="h-skills">
+  <div class="pane-head"><h2 id="h-skills">Skills</h2><code>cat skills.toml</code></div>
+  <dl class="skills">
+    <div><dt>Languages</dt><dd>Java, TypeScript, JavaScript, Python, C#, C, Scheme</dd></div>
+    <div><dt>Backend</dt><dd>Spring, Hibernate, Airflow, Kafka, RabbitMQ, JUnit, Mockito</dd></div>
+    <div><dt>APIs</dt><dd>REST, GraphQL, SOAP, OpenAPI, microservices, rate limiting</dd></div>
+    <div><dt>Data</dt><dd>SQL, Snowflake, Vertica, Hadoop, Hive, Spark, Elasticsearch</dd></div>
+    <div><dt>Scale</dt><dd>Redis, Memcached, Aerospike, AWS</dd></div>
+    <div><dt>Running it</dt><dd>Splunk, SignalFx, Prometheus, Grafana, Docker, CI</dd></div>
+  </dl>
+</section>
 
+<section class="pane" id="projects" aria-labelledby="h-projects">
+  <div class="pane-head"><h2 id="h-projects">Projects</h2><code>ls ~/projects</code></div>
+  <div class="cards">
+    <article class="card card-wide">
+      <a class="shot" href="https://safeterrainiq.paulsena.workers.dev/" tabindex="-1" aria-hidden="true"><img src="img/safeterrainiq.webp" width="960" height="600" loading="lazy" alt=""></a>
+      <div>
+        <h3><a href="https://safeterrainiq.paulsena.workers.dev/">SafeTerrainIQ</a></h3>
+        <p>Landslide risk for homeowners in Western North Carolina, after Hurricane Helene. Look up an address and it combines county slope and elevation data with a short survey of the ground, then explains the risk in plain language. A weekend hackathon prototype.</p>
+        <p class="tech">TypeScript, ArcGIS, Cloudflare Workers</p>
+        <p class="links"><a href="https://github.com/paulsena/SafeTerrainIQ">Source<span class="vh"> for SafeTerrainIQ</span></a></p>
+      </div>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://paulsena.github.io/beer-pong/" tabindex="-1" aria-hidden="true"><img src="img/beer-pong.webp" width="960" height="600" loading="lazy" alt=""></a>
+      <div>
+        <h3><a href="https://paulsena.github.io/beer-pong/">Beer Pong 3D</a></h3>
+        <p>Two-player online beer pong with real physics. Browsers connect straight to each other over WebRTC, so there’s no game server to run.</p>
+        <p class="tech">TypeScript, Three.js, Rapier, WebRTC</p>
+        <p class="links"><a href="https://github.com/paulsena/beer-pong">Source<span class="vh"> for Beer Pong 3D</span></a></p>
+      </div>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://paulsena.github.io/Ski-Free-Or-Die/" tabindex="-1" aria-hidden="true"><img src="img/ski-free.webp" width="960" height="600" loading="lazy" alt=""></a>
+      <div>
+        <h3><a href="https://paulsena.github.io/Ski-Free-Or-Die/">Ski Free Or Die!</a></h3>
+        <p>SkiFree by way of the Commodore 64, with roguelike progression and weekly online leaderboards. Yes, there’s a yeti.</p>
+        <p class="tech">TypeScript, Lua</p>
+        <p class="links"><a href="https://github.com/paulsena/Ski-Free-Or-Die">Source<span class="vh"> for Ski Free Or Die</span></a></p>
+      </div>
+    </article>
+  </div>
+  <ul class="ls">
+    <li><a href="https://github.com/paulsena/the-asheville-setlist">the-asheville-setlist</a><span>Finds live music in Asheville by collecting listings from local venues.</span><em>Go, PostgreSQL, Next.js</em></li>
+    <li><a href="https://github.com/paulsena/chatbot-persona">chatbot-persona</a><span>A Discord bot that imitates a friend, built two ways: retrieval and fine-tuning.</span><em>Python, RAG, LoRA</em></li>
+    <li><a href="https://github.com/paulsena/windrose-server-monitor">windrose-server-monitor</a><span>Live dashboard and Discord alerts for a game server, with nothing to install.</span><em>Python</em></li>
+    <li><a href="https://aoe.paulsena.com/">aoe2-replay-analyzer</a><span>Turns Age of Empires II replays into a report on what went wrong.</span><em>Python</em></li>
+    <li><a href="https://www.ashevillemardigras.org/">asheville-mardi-gras</a><span>A fast static rebuild of the parade’s website.</span><em>Astro</em></li>
+  </ul>
+  <article class="card card-wide card-old">
+    <a class="shot" href="https://youtu.be/QzPYhymQEno" tabindex="-1" aria-hidden="true"><img src="img/tabber.webp" width="960" height="600" loading="lazy" alt=""></a>
+    <div>
+      <h3><a href="https://youtu.be/QzPYhymQEno">Tabber, the guitar that teaches you</a></h3>
+      <p>At Boston Startup Weekend in 2011, my team wired LEDs under a guitar’s fretboard to show you where to put your fingers. I led the software. We won first place for technology and second overall, and two teammates turned it into a startup.</p>
+      <p class="tech">C#, Arduino, a lot of solder</p>
+      <p class="links"><a href="http://techcrunch.com/2012/02/22/tabber-adds-an-led-light-show-to-any-guitar/">TechCrunch on Tabber</a></p>
     </div>
-    <!-- /.content-section-a -->
+  </article>
+</section>
 
-    <div class="content-section-b" id="photos">
+<section class="pane" id="reviews" aria-labelledby="h-reviews">
+  <div class="pane-head"><h2 id="h-reviews">Reviews</h2><code>gh pr view paul --comments</code></div>
+  <div class="reviews">
+    <blockquote><p>When I look to assemble a project team, of course I want the “A” team. […] Paul was consistently 100% utilized. That speaks volume when every PM requests a particular resource.</p><footer>Hank H., Project Manager, Fruition Partners</footer></blockquote>
+    <blockquote><p>He is able to communicate very complex technical topics to a broad, sometime less technical, audience.</p><footer>Michael W., Senior Software Engineer, McGladrey</footer></blockquote>
+    <blockquote><p>He does a great job of balancing direct feedback with being a team player.</p><footer>Jack N., Director of Information Management, McGladrey</footer></blockquote>
+  </div>
+  <p class="more"><a href="https://www.linkedin.com/in/paulsena">Read the full recommendations on LinkedIn</a></p>
+</section>
 
-        <div class="container">
+<section class="pane" id="photos" aria-labelledby="h-photos" hidden>
+  <div class="pane-head"><h2 id="h-photos">Photos</h2><code>open ~/photos/travel</code></div>
+  <p class="prose">I once spent 14 months overseas with a carry-on bag, a laptop and a camera.</p>
+  <div id="albums"></div>
+</section>
 
-            <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <br/>
-                    <br/>
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Travel & Photography</h2>
-                    <p class="lead">Food for the mind and soul.<br/>
-                        A journey through a part of South America and Europe.<br/>
-                        A new found passion and addiction to sub cultures throughout the world.</p>
-                    <a class="btn btn-primary" href="photos.html">Photos Page</a>
-                </div>
-                <div class="col-lg-5 col-sm-pull-6  col-sm-6">
-                    <img class="img-responsive" src="img/dog.png" alt="">
-                </div>
-            </div>
+<section class="pane" id="contact" aria-labelledby="h-contact">
+  <div class="pane-head"><h2 id="h-contact">Contact</h2><code>mail paul</code></div>
+  <p class="contact-line">Hiring, building something, or need a bass player?</p>
+  <p class="actions">
+    <a class="btn btn-main" id="mail" href="https://www.linkedin.com/in/paulsena">paulsena at gmail dot com</a>
+    <a class="btn" href="https://www.linkedin.com/in/paulsena" data-print="linkedin.com/in/paulsena">LinkedIn</a>
+    <a class="btn" href="https://github.com/paulsena" data-print="github.com/paulsena">GitHub</a>
+  </p>
+</section>
+</main>
 
-        </div>
-        <!-- /.container -->
+<div class="shell" id="shell" role="region" aria-label="Interactive shell" hidden>
+  <div class="shell-out" id="shell-out" aria-live="polite" tabindex="0" aria-label="Shell output"></div>
+  <form id="shell-form" autocomplete="off">
+    <label class="ps1" for="shell-in">paul@asheville:~$</label>
+    <input id="shell-in" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+    <button type="button" id="shell-close" aria-label="Close shell">exit</button>
+  </form>
+</div>
 
-    </div>
-    <!-- /.content-section-b -->
-
-    <div class="content-section-a" id="blog">
-
-        <div class="container">
-
-            <div class="row">
-                <div class="col-lg-5 col-sm-6">
-                    <br/>
-                    <br/>
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Blog</h2>
-                    <p class="lead">Thoughts and musings of a Brogrammer.</p>
-                    <a class="btn btn-primary" href="http://paulsena.tumblr.com" target="_blank">Tumblr</a>
-                </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
-                    <img class="img-responsive" src="img/phones.png" alt="">
-                </div>
-            </div>
-
-        <br/><br/><br/><br/><br/><br/><br/>
-        </div>
-        <!-- /.container -->
-    </div>
-    <!-- /.content-section-a -->
-
-
-    <div class="banner" id="contact">
-
-        <div class="container">
-
-            <div class="row">
-                <div class="col-lg-6">
-                    <h2>Connect:</h2>
-                </div>
-                <div class="col-lg-6">
-                    <ul class="list-inline banner-social-buttons">
-                        <li>
-                            <a href="https://github.com/paulsena" class="btn btn-default btn-lg" target="_blank"><i class="fa fa-github fa-fw"></i> <span class="network-name">Github</span></a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/paulsena" class="btn btn-default btn-lg" target="_blank"><i class="fa fa-linkedin fa-fw"></i> <span class="network-name">Linkedin</span></a>
-                        </li>
-                        <li>
-                            <a href="https://twitter.com/paulsena" class="btn btn-default btn-lg" target="_blank"><i class="fa fa-twitter fa-fw"></i> <span class="network-name">Twitter</span></a>
-                        </li>
-                    </ul>
-                    <div class="row">
-                      <div class="col-xs-12">
-                        <br/>
-                        <p class="lead"><b>Email me at</b> paulsena at gmail com</p>
-                      </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.banner -->
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <ul class="list-inline">
-                        <li>
-                            <a href="#home">Home</a>
-                        </li>
-                        <li class="footer-menu-divider">&sdot;</li>
-                        <li>
-                            <a href="#about">About Me</a>
-                        </li>
-                        <li class="footer-menu-divider">&sdot;</li>
-                        <li>
-                            <a href="#photos">Travel & Photography</a>
-                        </li>
-                        <li class="footer-menu-divider">&sdot;</li>
-                        <li>
-                            <a href="#blog">Blog</a>
-                        </li>
-                        <li class="footer-menu-divider">&sdot;</li>
-                        <li>
-                            <a href="#contact">Contact</a>
-                        </li>
-                    </ul>
-                    <p class="copyright text-muted small">Copyright &copy; PaulSena.com. Hosted with <span class="glyphicon glyphicon-heart" style="color:red"></span> on Github.io Pages</p>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- jQuery -->
-    <script src="js/jquery.js"></script>
-
-    <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.min.js"></script>
-
+<div class="bar">
+  <nav aria-label="Sections">
+    <a href="#top"><i></i>top</a>
+    <a href="#work"><i></i>work</a>
+    <a href="#projects"><i></i>projects</a>
+    <a href="#photos" hidden><i></i>photos</a>
+    <a href="#contact"><i></i>contact</a>
+  </nav>
+  <div class="bar-right js-only">
+    <output id="stats" aria-hidden="true"></output>
+    <button type="button" id="b-pause">pause</button>
+    <button type="button" id="b-theme">light</button>
+    <button type="button" id="b-shell" aria-expanded="false" aria-controls="shell">shell<kbd>/</kbd></button>
+  </div>
+</div>
+<script src="js/field.js" defer></script>
+<script src="js/shell.js" defer></script>
 </body>
-
 </html>
