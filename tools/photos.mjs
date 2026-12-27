@@ -3,11 +3,11 @@
 //
 //   npm install --no-save sharp && node tools/photos.mjs
 //
-// It reads tools/albums.local.json, which git ignores because anyone with an
-// album link can open the whole album, not just the photos chosen here:
+// It reads tools/albums.json. The album links are shown on the page, so only list
+// albums whose every photo can be public:
 //
 //   [{ "title": "Salta, Argentina",
-//      "links": ["https://photos.app.goo.gl/xxxx"],
+//      "links": [{ "url": "https://photos.app.goo.gl/xxxx", "label": "optional" }],
 //      "pick": { "<end of the photo's id>": "Alt text", ... } }]
 //
 // Leave out "pick" to list an album's photo ids. Dates come from Google Photos.
@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
 const root = new URL('../', import.meta.url);
-const stops = JSON.parse(await readFile(new URL('tools/albums.local.json', root), 'utf8'));
+const stops = JSON.parse(await readFile(new URL('tools/albums.json', root), 'utf8'));
 const ITEM = /\["(AF1Qip[\w-]+)",\["(https:\/\/lh3\.googleusercontent\.com\/[^"]+)",\d+,\d+.*?\],(\d{12,13}),"[^"]*",(-?\d+),\d{12,13}/gs;
 const month = (t) => new Date(t).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
@@ -33,7 +33,7 @@ async function readAlbum(link) {
 
 const albums = [];
 for (const { title, links, pick } of stops) {
-  const all = (await Promise.all(links.map(readAlbum))).flat();
+  const all = (await Promise.all(links.map((l) => readAlbum(l.url)))).flat();
   if (!pick) {
     console.log(`${title}:`);
     for (const p of all) console.log(`  ${p.id.slice(-10)}  ${new Date(p.taken).toISOString().slice(0, 10)}  ${p.url}=w600`);
@@ -60,7 +60,7 @@ for (const { title, links, pick } of stops) {
   let from = month(Math.min(...times));
   const to = month(Math.max(...times));
   if (from !== to && from.slice(-4) === to.slice(-4)) from = from.slice(0, 3);
-  albums.push({ title, when: from === to ? from : `${from} – ${to}`, latest: Math.max(...times), photos });
+  albums.push({ title, when: from === to ? from : `${from} – ${to}`, latest: Math.max(...times), links, photos });
   console.log(`${title}, ${albums.at(-1).when}: ${photos.length} photos`);
 }
 if (albums.length) {

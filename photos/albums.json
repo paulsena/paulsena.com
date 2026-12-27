@@ -2,6 +2,11 @@
  {
   "title": "Vermont",
   "when": "Aug 2020 – Jan 2021",
+  "links": [
+   {
+    "url": "https://photos.app.goo.gl/2u1Eh4jU6edhJfoZ6"
+   }
+  ],
   "photos": [
    {
     "small": "photos/vermont/01-s.webp",
@@ -78,6 +83,11 @@
  {
   "title": "Boston, during lockdown",
   "when": "Mar – May 2020",
+  "links": [
+   {
+    "url": "https://photos.app.goo.gl/UrHpPJ9FNJV6iVMR8"
+   }
+  ],
   "photos": [
    {
     "small": "photos/boston-during-lockdown/01-s.webp",
@@ -126,6 +136,11 @@
  {
   "title": "Bahia, Brazil",
   "when": "Apr – May 2015",
+  "links": [
+   {
+    "url": "https://photos.app.goo.gl/vZiL7By5bJ1fMJnR6"
+   }
+  ],
   "photos": [
    {
     "small": "photos/bahia-brazil/01-s.webp",
@@ -174,6 +189,11 @@
  {
   "title": "Rio de Janeiro, Brazil",
   "when": "Jun 2013 – Jun 2014",
+  "links": [
+   {
+    "url": "https://photos.app.goo.gl/SBXyDaLPPGeWQ1gC8"
+   }
+  ],
   "photos": [
    {
     "small": "photos/rio-de-janeiro-brazil/01-s.webp",
@@ -222,6 +242,11 @@
  {
   "title": "Salta, Argentina",
   "when": "Jun 2013",
+  "links": [
+   {
+    "url": "https://photos.app.goo.gl/jq28nDSDU2R9URwx5"
+   }
+  ],
   "photos": [
    {
     "small": "photos/salta-argentina/01-s.webp",
@@ -242,6 +267,11 @@
  {
   "title": "Florianópolis, Brazil",
   "when": "Apr 2013",
+  "links": [
+   {
+    "url": "https://photos.app.goo.gl/iXxjm7Uv7mUEkZc76"
+   }
+  ],
   "photos": [
    {
     "small": "photos/florianopolis-brazil/01-s.webp",
@@ -283,6 +313,16 @@
  {
   "title": "Sri Lanka",
   "when": "Aug 2007",
+  "links": [
+   {
+    "label": "wildlife album",
+    "url": "https://photos.google.com/share/AF1QipNOdMLzEa_8u1EqMJGeLeq6p2lA6KCIg-lKZJPDOW4bgnFVCNFeUlGLacUslDRDwg?key=SVhlajJHV21CMFpLZFNpZUZxSDV5Q0l1a1VoTHF3"
+   },
+   {
+    "label": "scenery album",
+    "url": "https://photos.google.com/share/AF1QipNamXKqxSzmplI13ConG7inIwteynYn05O_8HNKFMCBa_UgMpLMGIsOYyb0OF5EWw?key=XzJ4MTVVaVVnRmFsVWNaTnQya1VKTExoWkhSODdR"
+   }
+  ],
   "photos": [
    {
     "small": "photos/sri-lanka/01-s.webp",

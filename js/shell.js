@@ -68,7 +68,7 @@
     exit: ['close the shell', () => toggle(false)],
     git: ['', (a) => (a[0] === 'log' ? (show('work'), say('Showing work.')) : say('git: only `git log` works here', 'err'))],
     gh: ['', () => { show('reviews'); say('Showing reviews.'); }],
-    sudo: ['', (a) => say(a.join(' ') === 'hire paul' ? `Permission granted. Write to ${mail}` : 'paul is not in the sudoers file. Try: sudo hire paul', a.join(' ') === 'hire paul' ? '' : 'err')],
+    sudo: ['', (a) => say(a.join(' ') === 'consult paul' ? `Permission granted. Write to ${mail}` : 'paul is not in the sudoers file. Try: sudo consult paul', a.join(' ') === 'consult paul' ? '' : 'err')],
     vim: ['', () => say('You’re in vim now. Just kidding. You can still type exit.')],
     rm: ['', () => say('rm: nice try', 'err')],
     pwd: ['', () => say('/home/paul')],
@@ -124,7 +124,11 @@
     view.onkeydown = (e) => { if (e.key === 'ArrowLeft') go(i - 1); if (e.key === 'ArrowRight') go(i + 1); };
     for (const al of albums) {
       const d = document.createElement('li'), h = document.createElement('h3'), w = document.createElement('p'), g = document.createElement('div');
-      w.className = 'when'; w.textContent = al.when; g.className = 'shots'; h.textContent = al.title;
+      w.className = 'when'; w.textContent = al.when;
+      for (const { label, url } of al.links || []) {
+        const a = document.createElement('a'), to = document.createElement('span');
+        a.href = url; a.textContent = label || 'full album'; to.className = 'vh'; to.textContent = `: ${al.title}, on Google Photos`; a.append(to); w.append(a);
+      } g.className = 'shots'; h.textContent = al.title;
       al.photos.forEach((p) => {
         const n = all.push({ large: p.large, alt: p.alt, note: `${al.title}, ${al.when}` }) - 1;
         const b = document.createElement('button'), im = new Image(p.w, p.h);
