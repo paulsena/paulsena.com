@@ -201,7 +201,7 @@ blockquote footer { color: var(--soft); margin-top: 10px; font-size: 16px; }
   @page { size: letter; margin: 0.5in 0.6in; }
   :root, [data-theme] { color-scheme: light; --ground: #fff; --pane: #fff; --ink: #14262b; --soft: #4d6066; --accent: #a13d12; --minus: #0d6f73; --line: #c4d0ce; }
   #field, #name, .bar, .shell, .prompt, .hero .actions, .hint, .portrait, .shot, .pane-head code, #photos, #reviews, .ls, .card-old, .links, .skip, .about .prose { display: none !important; }
-  body { font-size: 9.6pt; line-height: 1.38; padding: 0; }
+  body { font-size: 9.4pt; line-height: 1.34; padding: 0; }
   .wrap, .pane { width: 100%; }
   .hero { min-height: 0; display: block; padding: 0; }
   .h1-text { position: static !important; width: auto !important; height: auto !important; clip-path: none !important; }
@@ -217,7 +217,7 @@ blockquote footer { color: var(--soft); margin-top: 10px; font-size: 16px; }
   code, .when, .tech, dt, .btn { font-size: 8.25pt; }
   .when { margin: 0 0 2pt; }
   .tech { margin-top: 2pt; }
-  .graph > li { padding: 0 0 9pt 24pt; break-inside: avoid; }
+  .graph > li { padding: 0 0 7.5pt 24pt; break-inside: avoid; }
   .graph > .branch { padding-left: 34pt; }
   .graph > li::after { width: 8px; height: 8px; left: calc(var(--x) - 3px); top: 4px; box-shadow: 0 0 0 2px #fff; }
   .graph > .branch::after { left: calc(var(--x) + 14px); }
