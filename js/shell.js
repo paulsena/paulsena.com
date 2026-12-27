@@ -53,7 +53,7 @@
 
   const CMDS = {
     help: ['list the commands', () => say(Object.entries(CMDS).filter(([, c]) => c[0]).map(([n, c]) => n.padEnd(10) + c[0]).join('\n'))],
-    whoami: ['the short version', () => say('Paul Senatillaka. Senior backend engineer in Asheville, NC.\nAPIs, ad platforms, data pipelines, observability. Bass guitar.')],
+    whoami: ['the short version', () => say('Paul Senatillaka. Senior software engineer at CrowdStrike, in Asheville, NC.\nBackend services, APIs, data pipelines, cloud security. Bass guitar.')],
     ls: ['list sections, or: ls projects', (a) => say(/^(~\/)?projects\/?$/.test(a[0] || '') ? Object.keys(LINKS).slice(0, 8).join('  ') : SECTIONS.join('  '))],
     cat: ['go to a section, like: cat work', (a) => { const s = (a[0] || '').replace(/\.\w+$/, ''); if (!s) say('usage: cat <section>', 'err'); else if (SECTIONS.includes(s) || s === 'photos') show(s) ? say(`Showing ${s}.`) : say(`cat: ${a[0]}: nothing here yet`, 'err'); else say(`cat: ${a[0]}: No such file or directory`, 'err'); }],
     open: ['open a project or link, like: open beer-pong', (a) => { const u = Object.hasOwn(LINKS, a[0]) && LINKS[a[0]]; if (u) { say(`Opening ${a[0]}.`); window.open(u, '_blank', 'noopener'); } else say(`open: try one of: ${Object.keys(LINKS).join(', ')}`, 'err'); }],

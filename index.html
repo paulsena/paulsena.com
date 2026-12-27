@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Paul Senatillaka, senior backend engineer</title>
-<meta name="description" content="Paul Senatillaka is a senior backend engineer in Asheville, NC. APIs, ad platforms, data pipelines and observability, including eight years at KAYAK.">
+<title>Paul Senatillaka, senior software engineer</title>
+<meta name="description" content="Paul Senatillaka is a senior software engineer at CrowdStrike, based in Asheville, NC. Backend services, APIs, data pipelines and cloud security, with eight years at KAYAK before that.">
 <meta name="theme-color" content="#0c2027">
 <link rel="canonical" href="https://paulsena.com/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Paul Senatillaka, senior backend engineer">
-<meta property="og:description" content="APIs, ad platforms, data pipelines and observability. Also: a name you can knock over and hand to Conway's Game of Life.">
+<meta property="og:title" content="Paul Senatillaka, senior software engineer">
+<meta property="og:description" content="Backend services, APIs, data pipelines and cloud security. Also: a name you can knock over and hand to Conway's Game of Life.">
 <meta property="og:url" content="https://paulsena.com/">
 <meta property="og:image" content="https://paulsena.com/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="css/site.css">
 <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Paul Senatillaka","url":"https://paulsena.com/","jobTitle":"Senior Backend Engineer","address":{"@type":"PostalAddress","addressLocality":"Asheville","addressRegion":"NC"},"alumniOf":"University of Massachusetts Lowell","sameAs":["https://github.com/paulsena","https://www.linkedin.com/in/paulsena"]}
+{"@context":"https://schema.org","@type":"Person","name":"Paul Senatillaka","url":"https://paulsena.com/","jobTitle":"Senior Software Engineer","worksFor":{"@type":"Organization","name":"CrowdStrike"},"address":{"@type":"PostalAddress","addressLocality":"Asheville","addressRegion":"NC"},"alumniOf":"University of Massachusetts Lowell","sameAs":["https://github.com/paulsena","https://www.linkedin.com/in/paulsena"]}
 </script>
 </head>
 <body>
@@ -32,7 +32,7 @@
     <p class="prompt" data-quiet><span class="ps1">paul@asheville:~$</span> whoami</p>
     <h1><span class="h1-text">Paul Senatillaka</span><span id="name" aria-hidden="true"></span></h1>
     <div class="intro" data-quiet>
-      <p class="lede">Senior backend engineer. I build the APIs, ad platforms and data pipelines behind products people use at scale, and the dashboards that say when something’s about to break.</p>
+      <p class="lede">Senior software engineer at CrowdStrike, working on cloud security. Before that, eight years at KAYAK. I build backend services, APIs and data pipelines that have to hold up at scale.</p>
       <p class="actions">
         <a class="btn btn-main" href="#work">See my work</a>
         <a class="btn" href="Paul%20Senatillaka%20Online%20Resume.pdf">Résumé (PDF)</a>
@@ -47,7 +47,7 @@
   <div class="pane-head"><h2 id="h-about">About</h2><code>cat about.md</code></div>
   <div class="about">
     <div class="prose">
-      <p>I’ve worked in software since 2006. I started in QA, got promoted into development by showing I could code, and finished my computer science degree while working full time. Since then I’ve built ad systems, search APIs and more than 25 enterprise integrations.</p>
+      <p>I’ve worked in software since 2006. I started in QA, got promoted into development by showing I could code, and finished my computer science degree while working full time. Since then I’ve worked on ad systems, search APIs, more than 25 enterprise integrations and, these days, cloud security.</p>
       <p>I like the parts of backend work that other people depend on and rarely see: a response that’s 30% smaller, a pipeline that finishes, an alert that fires before the customer notices.</p>
       <p>I wrote my first games in QBasic at 13 and joined FIRST Robotics in high school. Now I’m the lead software mentor for a high school robotics team here in Asheville.</p>
     </div>
@@ -67,6 +67,15 @@
 <section class="pane" id="work" aria-labelledby="h-work">
   <div class="pane-head"><h2 id="h-work">Work</h2><code>git log --graph career</code></div>
   <ol class="graph">
+    <li>
+      <h3>Senior Software Engineer, Falcon Cloud Security <span class="at">CrowdStrike</span></h3>
+      <p class="when">Jun 2024 – now</p>
+      <ul>
+        <li>Work on the cloud workload protection platform (CWPP), and now on runtime protection. Together they detect and stop attacks on virtual machines, containers and Kubernetes while they’re running.</li>
+        <li>Build the backend microservices in Go, working heavily with event streaming, caching, relational data and search.</li>
+      </ul>
+      <p class="tech">Go, Kafka, Kubernetes, Redis, PostgreSQL, OpenSearch, Elasticsearch</p>
+    </li>
     <li>
       <h3>Senior Engineer, Ads <span class="at">KAYAK</span></h3>
       <p class="when">Jul 2018 – Oct 2023, remote</p>
@@ -129,12 +138,12 @@
 <section class="pane" id="skills" aria-labelledby="h-skills">
   <div class="pane-head"><h2 id="h-skills">Skills</h2><code>cat skills.toml</code></div>
   <dl class="skills">
-    <div><dt>Languages</dt><dd>Java, TypeScript, JavaScript, Python, C#, C, Scheme</dd></div>
+    <div><dt>Languages</dt><dd>Go, Java, TypeScript, JavaScript, Python, C#, C, Scheme</dd></div>
     <div><dt>Backend</dt><dd>Spring, Hibernate, Airflow, Kafka, RabbitMQ, JUnit, Mockito</dd></div>
     <div><dt>APIs</dt><dd>REST, GraphQL, SOAP, OpenAPI, microservices, rate limiting</dd></div>
-    <div><dt>Data</dt><dd>SQL, Snowflake, Vertica, Hadoop, Hive, Spark, Elasticsearch</dd></div>
+    <div><dt>Data</dt><dd>PostgreSQL, Elasticsearch, OpenSearch, Snowflake, Vertica, Hadoop, Hive, Spark</dd></div>
     <div><dt>Scale</dt><dd>Redis, Memcached, Aerospike, AWS</dd></div>
-    <div><dt>Running it</dt><dd>Splunk, SignalFx, Prometheus, Grafana, Docker, CI</dd></div>
+    <div><dt>Running it</dt><dd>Kubernetes, Docker, Splunk, SignalFx, Prometheus, Grafana, CI</dd></div>
   </dl>
 </section>
 
